@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+body {
+  color-scheme: light;
+  /* background: #000; */
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  /* helps with oklch conversion in some browsers */
+}
+.font1{
+  font-family: "Playfair Display";
+}
+.bg-white { background-color: #ffffff !important; }
+.text-black { color: #000000 !important; }
+.bg-gray-50 { background-color: #f9fafb !important; }
+
+/* 
+.nn{
+  background-color: rgba(0, 98, 255, 0.897);
+  padding-right: 3px;
+  padding-left: 3px;
+  padding-bottom: 3px;
+  padding-top: 3px;
+  border-radius: 5px;
+}
+
+.n{
+  color: red;
+} */
